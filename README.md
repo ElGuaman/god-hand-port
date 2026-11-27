@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ElGuaman/god-hand-port/main/header-artwork.png" alt="God Hand PC Port" width="100%" />
+  <img src="https://raw.githubusercontent.com/ElGuaman/god-hand-port/main/banner.png" alt="God Hand PC Port" width="100%" />
 </p>
 
 <h1 align="center">👊 God Hand PC Port</h1>
@@ -10,14 +10,14 @@
 
 <p align="center">
   <a href="https://github.com/ElGuaman/god-hand-port/releases/latest">
-    <img src="https://img.shields.io/github/v/release/ElGuaman/god-hand-port?style=for-the-badge&color=e6a825&label=Última%20versión" alt="Última versión" />
+    <img src="https://img.shields.io/github/v/release/ElGuaman/god-hand-port?style=for-the-badge&color=e6a825&label=Version" alt="Version" />
   </a>
   <a href="https://github.com/ElGuaman/god-hand-port/releases">
     <img src="https://img.shields.io/github/downloads/ElGuaman/god-hand-port/total?style=for-the-badge&color=d9532f&label=Descargas" alt="Descargas" />
   </a>
   <img src="https://img.shields.io/badge/Plataforma-Windows%20x64-0078D6?style=for-the-badge&logo=windows" alt="Windows x64" />
   <img src="https://img.shields.io/badge/GPU-OpenGL%204.3%2B-5586A4?style=for-the-badge&logo=opengl" alt="OpenGL 4.3+" />
-  <img src="https://img.shields.io/badge/Versión%20PS2-PAL%20SLES__544.90-4a4a4a?style=for-the-badge" alt="PAL SLES_544.90" />
+  <img src="https://img.shields.io/badge/Version%20PS2-PAL%20SLES__544.90-4a4a4a?style=for-the-badge" alt="PAL SLES_544.90" />
 </p>
 
 ---
